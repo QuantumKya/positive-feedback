@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dk5dq75las14t"]
+
+[ext_resource type="Script" uid="uid://chk153m8vhtm3" path="res://scripts/rna_maker.gd" id="1_vacmq"]
+
+[node name="RNA Maker" type="Node2D" unique_id=975758805]
+script = ExtResource("1_vacmq")
+scroll_speed = 150.0
+
+[node name="Backbone" type="Node2D" parent="." unique_id=1785264787]
+
+[node name="DNA Nucleotides" type="Node2D" parent="." unique_id=1725926783]
+
+[node name="RNA Nucleotides" type="Node2D" parent="." unique_id=1133376487]
